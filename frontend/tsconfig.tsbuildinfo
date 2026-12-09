@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/filter.ts","./src/labels.ts","./src/logic.test.ts","./src/main.tsx","./src/money.ts","./src/types.ts","./src/components/reportstep.tsx","./src/components/stepper.tsx","./src/components/supplementstep.tsx","./src/components/uploadstep.tsx"],"version":"5.6.3"}
